@@ -1,9 +1,9 @@
-import Image from "next/image";
+import Calculator from "@/component/Calculator";
 
 export default function Home() {
   return (
-    <div>
-      
+    <div className="min-h-screen flex justify-center items-center bg-[#e6e7e9]">
+      <Calculator />
     </div>
   );
 }
